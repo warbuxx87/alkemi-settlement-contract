@@ -1,0 +1,33 @@
+{
+  "name": "alkemi-settlement-contract",
+  "version": "1.0.0",
+  "description": "This contract is authoritative and performs the full settlement action on the Alkemi protocol between all components.",
+  "main": "truffle-config.js",
+  "directories": {
+    "test": "test",
+    "migrations": "migrations",
+    "contracts": "contracts"
+    },
+  "scripts": {
+    "test": "truffle test",
+    "compile": "truffle compile"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@bitbucket.org/project-alkemi/alkemi-settlement-contract.git"
+  },
+  "keywords": [
+    "alkemi",
+    "settlement",
+    "open",
+    "finance",
+    "DeFi",
+    "ethereum"
+  ],
+  "author": "Ryan Breen <ryan@alkemi.ai>",
+  "license": "MIT",
+  "homepage": "https://bitbucket.org/project-alkemi/alkemi-settlement-contract#readme",
+  "dependencies": {
+    "@openzeppelin/contracts": "^2.3.0"
+  }
+}
