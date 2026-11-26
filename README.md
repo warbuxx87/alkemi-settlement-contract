@@ -1,5 +1,21 @@
 # Alkemi Settlement Contract
 
+> Authoritative Solidity settlement contract for the Alkemi protocol (scaffold). Truffle · OpenZeppelin.
+
+<p>
+<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+<img src="https://img.shields.io/badge/Truffle-5E464D?style=flat-square&logo=truffle&logoColor=white" alt="Truffle" />
+</p>
+
+**About this repo:** Scaffold for the contract that performs final settlement between protocol components, fed by the [oracle contract](https://github.com/warbuxx87/alkemi-oracle-contract). Started by me in 2019. The original README follows.
+
+---
+
+<details open>
+<summary><b>Original README</b></summary>
+
+# Alkemi Settlement Contract
+
 [![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://alkemi.atlassian.net/wiki/spaces/EI/pages/3014874/Settlement+Smart+Contract)
 
 This contract is authoritative and performs the full settlement action on the Alkemi protocol between all components.
@@ -66,3 +82,6 @@ It is important to note that the project follows the standard Truffle project st
 Copyright © 2019 [Alkemi](https://github.com/project-alkemi).
 
 This project is [MIT](https://opensource.org/licenses/MIT) licensed.
+
+
+</details>
